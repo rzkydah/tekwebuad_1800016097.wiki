@@ -9,6 +9,7 @@ Langkah – langkah Pratikum 4 :
 ![tekweb4](https://user-images.githubusercontent.com/62318365/78120430-2371bf80-7434-11ea-890f-c007eaf09d60.JPG)
 
 4.	Hasil dari navigasi home.
+
 ![tekweb5](https://user-images.githubusercontent.com/62318365/78120467-35ebf900-7434-11ea-811d-c96b52c43ae5.JPG)
 
 5.	Membuat folder student.
@@ -29,6 +30,7 @@ Langkah – langkah Pratikum 4 :
 ![tekweb11](https://user-images.githubusercontent.com/62318365/78120821-c62a3e00-7434-11ea-9e72-8ea573b06a09.JPG)
 
 10.	Membuat folder teacher.
+
 ![tekweb12](https://user-images.githubusercontent.com/62318365/78120891-dc37fe80-7434-11ea-8f51-551a1b701d19.JPG)
 
 11.	Memanggil kelas TeacherComponent beserta alamat file. Dan di deklarasikan
@@ -41,4 +43,5 @@ Langkah – langkah Pratikum 4 :
 ![tekweb15](https://user-images.githubusercontent.com/62318365/78121543-b6f7c000-7435-11ea-8e1b-8c37ca73fc47.JPG)
 
 14.	Hasil navigasi Teacher apabila di klik.
+
 ![tekweb16](https://user-images.githubusercontent.com/62318365/78121690-e3134100-7435-11ea-8be9-ee07edb21c11.jpg)
